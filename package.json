@@ -1,0 +1,19 @@
+{
+  "name": "playwright-e2e-flows",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.28.1",
+    "@vitejs/plugin-react": "2.2.0",
+    "vite": "3.2.11"
+  }
+}
